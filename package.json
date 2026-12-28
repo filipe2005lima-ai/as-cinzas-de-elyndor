@@ -1,0 +1,10 @@
+{
+  "name": "as-cinzas-de-elyndor",
+  "version": "0.9.0",
+  "private": true,
+  "description": "RPG medieval 2D de Aethoria — retratos de líderes, progressão e árvores de habilidades",
+  "scripts": {
+    "test": "node test-syntax.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
