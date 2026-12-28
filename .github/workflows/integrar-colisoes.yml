@@ -32,7 +32,7 @@ jobs:
           if script_at < 0:
               raise SystemExit("Nao foi encontrado o script principal.")
           if "Elyndor collision layer — v1" not in html:
-              html = html[:script_at] + "\\n\\n" + source + "\\n" + html[script_at:]
+              html = html[:script_at] + "\n\n" + source + "\n" + html[script_at:]
               html_path.write_text(html, encoding="utf-8")
           PY
       - name: Validar JavaScript e testes existentes
