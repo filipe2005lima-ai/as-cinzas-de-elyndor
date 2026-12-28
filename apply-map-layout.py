@@ -14,9 +14,9 @@ replacements = {
         '{ id: "tavern", name: "Taverna do Estandarte Quebrado", x: 4.5, y: 15',
     '{ id: "forge", name: "Mercado & Forja", x: 12.2, y: 10.8':
         '{ id: "forge", name: "Mercado & Forja", x: 10, y: 9',
-    '{ id: "house_south", name: "Casa do Padeiro", x: 5, y: 13.5':
+    '{ id: "house_south", name: "Casa do Padeiro", x: 5.0, y: 13.5':
         '{ id: "house_south", name: "Casa do Padeiro", x: 6.5, y: 15',
-    '{ id: "house_southeast", name: "Moradia dos Jardineiros", x: 14, y: 13':
+    '{ id: "house_southeast", name: "Moradia dos Jardineiros", x: 14.0, y: 13.0':
         '{ id: "house_southeast", name: "Moradia dos Jardineiros", x: 16, y: 14',
     '{ id: "vh_inn", name: "Estalagem da Ponte", x: 11.2, y: 11':
         '{ id: "vh_inn", name: "Estalagem da Ponte", x: 10, y: 9',
