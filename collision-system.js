@@ -25,9 +25,17 @@
     if (Array.isArray(c.points) && c.points.length >= 3) {
       const pts = c.points.map(p => ({ x: b.x + finite(p.x, 0), y: b.y + finite(p.y, 0) }));
       if (pointInPolygon(x, y, pts)) return true;
-      // Expand polygon conservatively for the actor radius.
-      const nearest = pts.reduce((best, p) => Math.min(best, Math.hypot(x - p.x, y - p.y)), Infinity);
-      return nearest < padding;
+      // Expand the polygon along its edges, not only around its vertices.
+      const distanceToSegment = (p, a, b) => {
+        const dx = b.x - a.x, dy = b.y - a.y;
+        const length2 = dx * dx + dy * dy;
+        const t = length2 ? Math.max(0, Math.min(1, ((p.x - a.x) * dx + (p.y - a.y) * dy) / length2)) : 0;
+        return Math.hypot(p.x - (a.x + t * dx), p.y - (a.y + t * dy));
+      };
+      for (let i = 0; i < pts.length; i++) {
+        if (distanceToSegment({ x, y }, pts[i], pts[(i + 1) % pts.length]) <= padding) return true;
+      }
+      return false;
     }
     const halfW = Math.max(0.18, finite(c.halfW, b.style === "house" ? 0.58 : 0.92));
     const halfH = Math.max(0.18, finite(c.halfH, b.style === "house" ? 0.52 : 0.82));
