@@ -5,6 +5,7 @@ on:
       - colisoes-construcoes-v1
     paths:
       - collision-system.js
+      - apply-map-layout.py
       - test-collision.js
       - package.json
       - .github/workflows/integrar-colisoes.yml
@@ -18,6 +19,8 @@ jobs:
         with:
           ref: colisoes-construcoes-v1
           fetch-depth: 0
+      - name: Corrigir posições e sincronizar colisões
+        run: python3 apply-map-layout.py
       - name: Integrar no mesmo escopo do motor do jogo
         run: |
           python3 - <<'PY'
