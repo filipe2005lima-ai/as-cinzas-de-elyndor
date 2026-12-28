@@ -24,19 +24,27 @@ jobs:
           source_path = Path("collision-system.js")
           html = html_path.read_text(encoding="utf-8")
           source = source_path.read_text(encoding="utf-8")
-          # Remove a tentativa anterior de carregar o modulo por script externo.
+          changed = False
           tag_start = html.find('<script src="./collision-system.js">')
           if tag_start >= 0:
               tag_end = html.find("</script>", tag_start)
               if tag_end < 0:
                   raise SystemExit("Tag antiga do modulo esta incompleta.")
               html = html[:tag_start] + html[tag_end + len("</script>"):]
+              changed = True
+          # Limpa o texto literal que sobrou da antiga tag de carregamento.
+          cleaned = html.replace(r"\\n</body>", "</body>")
+          if cleaned != html:
+              html = cleaned
+              changed = True
           body_at = html.rfind("</body>")
           script_at = html.rfind("</script>", 0, body_at)
           if body_at < 0 or script_at < 0:
               raise SystemExit("Nao foi encontrado o script principal.")
           if "Elyndor collision layer — v1" not in html:
               html = html[:script_at] + "\n\n" + source + "\n" + html[script_at:]
+              changed = True
+          if changed:
               html_path.write_text(html, encoding="utf-8")
           PY
       - name: Validar JavaScript e testes existentes
@@ -49,6 +57,6 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add index.html
-            git commit -m "Corrige integracao da camada de colisao"
+            git commit -m "Limpa integracao da camada de colisao"
             git push
           fi
