@@ -6,6 +6,7 @@ on:
     paths:
       - collision-system.js
       - apply-map-layout.py
+      - browser-smoke.js
       - test-collision.js
       - package.json
       - .github/workflows/integrar-colisoes.yml
@@ -55,6 +56,12 @@ jobs:
         run: |
           node --check collision-system.js
           npm test
+      - name: Testar jogo real em Chromium no formato móvel
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8000 >/tmp/elyndor-http.log 2>&1 &
+          node browser-smoke.js
       - name: Salvar integracao na branch
         run: |
           if ! git diff --quiet; then
