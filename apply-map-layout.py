@@ -18,15 +18,15 @@ replacements = {
         '{ id: "house_south", name: "Casa do Padeiro", x: 6.5, y: 15',
     '{ id: "house_southeast", name: "Moradia dos Jardineiros", x: 14.0, y: 13.0':
         '{ id: "house_southeast", name: "Moradia dos Jardineiros", x: 16, y: 14',
-    '{ id: "vh_inn", name: "Estalagem da Ponte", x: 11.2, y: 11':
+    '{ id: "vh_inn", name: "Estalagem da Ponte", x: 11.2, y: 11.0':
         '{ id: "vh_inn", name: "Estalagem da Ponte", x: 10, y: 9',
-    '{ id: "dk_armory", name: "Arsenal da Fronteira", x: 11, y: 3.2':
+    '{ id: "dk_armory", name: "Arsenal da Fronteira", x: 11.0, y: 3.2':
         '{ id: "dk_armory", name: "Arsenal da Fronteira", x: 12, y: 3',
-    '{ id: "hd_gate", name: "Guarnição do Norte", x: 11, y: 11':
+    '{ id: "hd_gate", name: "Guarnição do Norte", x: 11.0, y: 11.0':
         '{ id: "hd_gate", name: "Guarnição do Norte", x: 10, y: 9',
-    '{ id: "dkz_hall", name: "Grande Forja Barak-Dûm", x: 10.8, y: 3':
+    '{ id: "dkz_hall", name: "Grande Forja Barak-Dûm", x: 10.8, y: 3.0':
         '{ id: "dkz_hall", name: "Grande Forja Barak-Dûm", x: 12, y: 3',
-    '{ id: "me_port", name: "Docas Marcelli", x: 11.4, y: 11':
+    '{ id: "me_port", name: "Docas Marcelli", x: 11.4, y: 11.0':
         '{ id: "me_port", name: "Docas Marcelli", x: 10, y: 9',
 }
 for old, new in replacements.items():
