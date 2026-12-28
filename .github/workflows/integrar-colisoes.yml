@@ -5,6 +5,8 @@ on:
       - colisoes-construcoes-v1
     paths:
       - collision-system.js
+      - test-collision.js
+      - package.json
       - .github/workflows/integrar-colisoes.yml
 permissions:
   contents: write
