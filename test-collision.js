@@ -41,7 +41,7 @@ const cleanMap = { name: "Mapa limpo", tiles: cleanTiles, spawn: {x:2,y:2},
   buildings: [{id:"safe",x:5,y:5,style:"house"}], trees: [] };
 sandbox.LOCAL_MAPS = { test: cleanMap };
 sandbox.state.currentLocationId = "test";
-assert.deepEqual(sandbox.ElyndorCollision.auditAllMaps(), [], "auditoria deve aceitar construção em terreno livre");
+assert.equal(sandbox.ElyndorCollision.auditAllMaps().length, 0, "auditoria deve aceitar construção em terreno livre");
 
 const badMap = { name: "Mapa irregular", tiles: cleanTiles, spawn: {x:2,y:2},
   buildings: [{id:"bad",x:5,y:5}], trees: [] };
