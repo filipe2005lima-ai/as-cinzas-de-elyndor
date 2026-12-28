@@ -32,8 +32,7 @@ jobs:
                   raise SystemExit("Tag antiga do modulo esta incompleta.")
               html = html[:tag_start] + html[tag_end + len("</script>"):]
               changed = True
-          # Limpa o texto literal que sobrou da antiga tag de carregamento.
-          cleaned = html.replace(r"\\n</body>", "</body>")
+          cleaned = html.replace(r"\n</body>", "</body>")
           if cleaned != html:
               html = cleaned
               changed = True
