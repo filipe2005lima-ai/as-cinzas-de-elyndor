@@ -774,14 +774,14 @@
         spawn: { x: 7.5, y: 6.5 },
         buildings: [
           { id: "governor", name: "Casa do Governador Local", x: 3.5, y: 3.5, roof: "#7c2d2d", wall: "#d6cbb8", door: { x: 4.5, y: 5.0 }, action: "Entrar", desc: "Sede administrativa de Valerium. Os decretos de impostos e recrutamento são afixados aqui." },
-          { id: "barracks", name: "Quartel da Legião", x: 10.5, y: 2.5, roof: "#4a4e54", wall: "#9ca3af", door: { x: 11.5, y: 4.5 }, action: "Inspecionar", desc: "Guarnição do Império de Valdória. Bandeiras escarlates tremulam sobre os muros." },
-          { id: "tavern", name: "Taverna do Estandarte Quebrado", x: 3.5, y: 11.5, roof: "#6b4226", wall: "#bfa588", door: { x: 4.5, y: 10.7 }, action: "Entrar", desc: "Refúgio de viajantes, desertores e mercadores." },
-          { id: "forge", name: "Mercado & Forja", x: 12.2, y: 10.8, roof: "#8c4a27", wall: "#a89f91", door: { x: 11.5, y: 11.2 }, action: "Negociar", desc: "Bancas de especiarias e a bigorna quente onde o aço anão encontra a estrada." },
+          { id: "barracks", name: "Quartel da Legião", x: 12, y: 3.5, roof: "#4a4e54", wall: "#9ca3af", door: { x: 11.5, y: 4.5 }, action: "Inspecionar", desc: "Guarnição do Império de Valdória. Bandeiras escarlates tremulam sobre os muros." },
+          { id: "tavern", name: "Taverna do Estandarte Quebrado", x: 4.5, y: 15, roof: "#6b4226", wall: "#bfa588", door: { x: 4.5, y: 10.7 }, action: "Entrar", desc: "Refúgio de viajantes, desertores e mercadores." },
+          { id: "forge", name: "Mercado & Forja", x: 10, y: 9, roof: "#8c4a27", wall: "#a89f91", door: { x: 11.5, y: 11.2 }, action: "Negociar", desc: "Bancas de especiarias e a bigorna quente onde o aço anão encontra a estrada." },
           { id: "house_northwest", name: "Casa dos Oleiros", x: 1.8, y: 5.4, style: "house", roof: "#a94e2e", wall: "#d8c7a8", door: { x: 2.6, y: 6.2 }, action: "Inspecionar", desc: "Uma pequena moradia de artesãos, com ânforas secando junto à entrada.", collision: { halfW: 0.55, halfH: 0.52 } },
           { id: "house_north", name: "Residência da Colina", x: 6.0, y: 1.7, style: "house", roof: "#9f482b", wall: "#d9c9ad", door: { x: 6.8, y: 2.5 }, action: "Inspecionar", desc: "Casa de uma família antiga de Valerium, construída em pedra clara.", collision: { halfW: 0.55, halfH: 0.52 } },
           { id: "house_east", name: "Casa dos Escribas", x: 14.0, y: 6.2, style: "house", roof: "#a64b2b", wall: "#d4c2a2", door: { x: 13.2, y: 7.0 }, action: "Inspecionar", desc: "Moradia estreita de escribas e funcionários do fórum.", collision: { halfW: 0.55, halfH: 0.52 } },
-          { id: "house_south", name: "Casa do Padeiro", x: 5.0, y: 13.5, style: "house", roof: "#ad542e", wall: "#d9c9ad", door: { x: 5.8, y: 12.7 }, action: "Inspecionar", desc: "Uma casa simples com forno de barro e cheiro de pão recém-assado.", collision: { halfW: 0.55, halfH: 0.52 } },
-          { id: "house_southeast", name: "Moradia dos Jardineiros", x: 14.0, y: 13.0, style: "house", roof: "#91452a", wall: "#cdbb9e", door: { x: 13.2, y: 12.2 }, action: "Inspecionar", desc: "Pequena casa cercada por vasos, ervas e ciprestes.", collision: { halfW: 0.55, halfH: 0.52 } }
+          { id: "house_south", name: "Casa do Padeiro", x: 6.5, y: 15, style: "house", roof: "#ad542e", wall: "#d9c9ad", door: { x: 5.8, y: 12.7 }, action: "Inspecionar", desc: "Uma casa simples com forno de barro e cheiro de pão recém-assado.", collision: { halfW: 0.55, halfH: 0.52 } },
+          { id: "house_southeast", name: "Moradia dos Jardineiros", x: 16, y: 14, style: "house", roof: "#91452a", wall: "#cdbb9e", door: { x: 13.2, y: 12.2 }, action: "Inspecionar", desc: "Pequena casa cercada por vasos, ervas e ciprestes.", collision: { halfW: 0.55, halfH: 0.52 } }
         ],
         trees: [{x:1.2,y:1.5},{x:2.3,y:1.0},{x:0.8,y:2.8},{x:1.8,y:3.6},{x:14.2,y:1.4},{x:13.2,y:2.1},{x:14.8,y:3.2},{x:1.0,y:12.2},{x:1.8,y:13.8},{x:2.6,y:14.5},{x:14.2,y:12.6},{x:13.4,y:14.0},{x:14.8,y:14.2}],
         npcIds: ["marcus", "dario", "aeren", "borin", "mara", "varus", "draven", "lyra"]
@@ -794,7 +794,7 @@
         spawn: { x: 7.5, y: 6.5 },
         buildings: [
           { id: "vh_market", name: "Salão Comercial", x: 4.0, y: 3.8, roof: "#9c6628", wall: "#dfd3be", door: { x: 4.8, y: 5.0 }, action: "Explorar", desc: "Armazéns de grãos, tecidos e caravanas internas de Valdória." },
-          { id: "vh_inn", name: "Estalagem da Ponte", x: 11.2, y: 11.0, roof: "#6b4226", wall: "#c7b299", door: { x: 10.6, y: 10.4 }, action: "Entrar", desc: "Ponto de parada favorito dos tropeiros que seguem para Valerium." }
+          { id: "vh_inn", name: "Estalagem da Ponte", x: 10, y: 9, roof: "#6b4226", wall: "#c7b299", door: { x: 10.6, y: 10.4 }, action: "Entrar", desc: "Ponto de parada favorito dos tropeiros que seguem para Valerium." }
         ],
         trees: [{x:1.4,y:2.0},{x:14.0,y:2.0},{x:1.5,y:13.0},{x:14.0,y:13.2}],
         npcIds: ["dario"]
@@ -807,7 +807,7 @@
         spawn: { x: 7.5, y: 6.5 },
         buildings: [
           { id: "dk_keep", name: "Torre de Vigia Drakmor", x: 4.0, y: 3.2, roof: "#3a3d42", wall: "#7c8087", door: { x: 4.8, y: 4.6 }, action: "Inspecionar", desc: "Bastião de pedra voltado para o norte, vigiando as movimentações de Nordheim." },
-          { id: "dk_armory", name: "Arsenal da Fronteira", x: 11.0, y: 3.2, roof: "#6e2a2a", wall: "#8c8f94", door: { x: 10.5, y: 4.6 }, action: "Inspecionar", desc: "Depósito de escudos, lanças e mantimentos das legiões." }
+          { id: "dk_armory", name: "Arsenal da Fronteira", x: 12, y: 3, roof: "#6e2a2a", wall: "#8c8f94", door: { x: 10.5, y: 4.6 }, action: "Inspecionar", desc: "Depósito de escudos, lanças e mantimentos das legiões." }
         ],
         trees: [{x:1.2,y:1.8},{x:14.4,y:2.2},{x:1.6,y:12.6}],
         npcIds: ["marcus"]
@@ -820,7 +820,7 @@
         spawn: { x: 7.5, y: 6.5 },
         buildings: [
           { id: "hd_hall", name: "Salão dos von Eberhardt", x: 3.8, y: 3.4, roof: "#2b4560", wall: "#c2c7cc", door: { x: 4.8, y: 4.8 }, action: "Inspecionar", desc: "Sede feudal da Família Real von Eberhardt em Haldren." },
-          { id: "hd_gate", name: "Guarnição do Norte", x: 11.0, y: 11.0, roof: "#454f59", wall: "#9ba1a8", door: { x: 10.5, y: 10.4 }, action: "Inspecionar", desc: "Posto das tropas das casas nobres de Nordheim." }
+          { id: "hd_gate", name: "Guarnição do Norte", x: 10, y: 9, roof: "#454f59", wall: "#9ba1a8", door: { x: 10.5, y: 10.4 }, action: "Inspecionar", desc: "Posto das tropas das casas nobres de Nordheim." }
         ],
         trees: [{x:1.5,y:1.5},{x:14.0,y:1.8},{x:1.4,y:13.0},{x:14.2,y:13.4}],
         npcIds: ["torvald"]
@@ -844,7 +844,7 @@
         tiles: BASE_ROAD_GRID,
         spawn: { x: 7.5, y: 6.5 },
         buildings: [
-          { id: "dkz_hall", name: "Grande Forja Barak-Dûm", x: 10.8, y: 3.0, roof: "#8c5a27", wall: "#706a65", door: { x: 10.2, y: 4.5 }, action: "Inspecionar", desc: "Salão subterrâneo iluminado por braseiros eternos." }
+          { id: "dkz_hall", name: "Grande Forja Barak-Dûm", x: 12, y: 3, roof: "#8c5a27", wall: "#706a65", door: { x: 10.2, y: 4.5 }, action: "Inspecionar", desc: "Salão subterrâneo iluminado por braseiros eternos." }
         ],
         trees: [],
         npcIds: ["dwalin_t", "borin"]
@@ -881,7 +881,7 @@
         spawn: { x: 7.5, y: 6.5 },
         buildings: [
           { id: "me_bank", name: "Casa Bancária Velloran", x: 3.8, y: 3.5, roof: "#365f82", wall: "#e3dbce", door: { x: 4.8, y: 4.9 }, action: "Inspecionar", desc: "Sede financeira das famílias republicanas de Merídia." },
-          { id: "me_port", name: "Docas Marcelli", x: 11.4, y: 11.0, roof: "#457b9d", wall: "#cfc7ba", door: { x: 10.6, y: 10.4 }, action: "Inspecionar", desc: "Porto movimentado que liga Aethoria por mar." }
+          { id: "me_port", name: "Docas Marcelli", x: 10, y: 9, roof: "#457b9d", wall: "#cfc7ba", door: { x: 10.6, y: 10.4 }, action: "Inspecionar", desc: "Porto movimentado que liga Aethoria por mar." }
         ],
         trees: [{x:1.6,y:1.8},{x:14.2,y:2.0}],
         npcIds: ["marcelli_t", "dario"]
@@ -1002,18 +1002,120 @@
       }
     })();
 
+
+    // Posicionamento automático e determinístico: nunca deixa edifícios sobre
+    // estradas, água, pontes, muralhas, árvores, outras construções ou o spawn.
+    function placementDimensions(building) {
+      const c = building.collision || {};
+      return {
+        w: Math.max(0.18, Number(c.halfW ?? (building.style === "house" ? 0.48 : 0.88))),
+        h: Math.max(0.18, Number(c.halfH ?? (building.style === "house" ? 0.45 : 0.78)))
+      };
+    }
+    function placementIsValid(map, building, x, y, reserved) {
+      const { w, h } = placementDimensions(building);
+      const minX = Math.floor(x - w), maxX = Math.floor(x + w);
+      const minY = Math.floor(y - h), maxY = Math.floor(y + h);
+      for (let ty = minY; ty <= maxY; ty++) {
+        for (let tx = minX; tx <= maxX; tx++) {
+          const tile = map.tiles?.[ty]?.[tx];
+          if (tile === undefined || [1, 2, 4, 6].includes(tile)) return false;
+        }
+      }
+      if (map.spawn && Math.abs(x - map.spawn.x) < w + 0.35 &&
+          Math.abs(y - map.spawn.y) < h + 0.35) return false;
+      for (const other of reserved) {
+        const d = placementDimensions(other);
+        if (Math.abs(x - other.x) < w + d.w && Math.abs(y - other.y) < h + d.h) return false;
+      }
+      for (const tree of (map.trees || [])) {
+        const tr = Math.max(0.32, Number(tree.collisionRadius || 0.43));
+        if (Math.abs(x - tree.x) < w + tr && Math.abs(y - tree.y) < h + tr) return false;
+      }
+      if (building.door) {
+        const dx = building.door.x - building.x, dy = building.door.y - building.y;
+        const doorX = x + dx, doorY = y + dy;
+        const doorTile = map.tiles?.[Math.floor(doorY)]?.[Math.floor(doorX)];
+        if (doorTile === undefined || doorTile === 2 || doorTile === 6) return false;
+      }
+      return true;
+    }
+    function findBuildingPlacement(map, building, reserved) {
+      const candidates = [];
+      for (let y = 1.5; y <= 18.5; y += 0.5) {
+        for (let x = 1.5; x <= 18.5; x += 0.5) {
+          if (!placementIsValid(map, building, x, y, reserved)) continue;
+          candidates.push({ x, y, distance: Math.hypot(x - building.x, y - building.y) });
+        }
+      }
+      candidates.sort((a, b) => a.distance - b.distance || a.y - b.y || a.x - b.x);
+      return candidates[0] || null;
+    }
+    function placeBuildingSafely(map, building) {
+      const pos = findBuildingPlacement(map, building, map.buildings || []);
+      if (!pos) {
+        console.warn("[Elyndor] Não foi possível encontrar espaço seguro para:", building.id, map.name);
+        return false;
+      }
+      const dx = building.door ? building.door.x - building.x : 0;
+      const dy = building.door ? building.door.y - building.y : 0;
+      building.x = pos.x;
+      building.y = pos.y;
+      if (building.door) {
+        building.door.x = pos.x + dx;
+        building.door.y = pos.y + dy;
+      }
+      return true;
+    }
+    function repairStaticBuildingPlacements() {
+      for (const map of Object.values(LOCAL_MAPS)) {
+        const original = map.buildings || [];
+        const placed = [];
+        const pending = [];
+        for (const building of original) {
+          if (placementIsValid(map, building, building.x, building.y, placed)) placed.push(building);
+          else pending.push(building);
+        }
+        for (const building of pending) {
+          const pos = findBuildingPlacement(map, building, placed);
+          if (pos) {
+            const dx = building.door ? building.door.x - building.x : 0;
+            const dy = building.door ? building.door.y - building.y : 0;
+            building.x = pos.x;
+            building.y = pos.y;
+            if (building.door) {
+              building.door.x = pos.x + dx;
+              building.door.y = pos.y + dy;
+            }
+          } else {
+            console.warn("[Elyndor] Construção manteve posição original; sem espaço alternativo:", building.id, map.name);
+          }
+          placed.push(building);
+        }
+        map.buildings = original;
+      }
+    }
+    repairStaticBuildingPlacements();
+
     for (const [key, src] of Object.entries(REGIONAL_SPRITE_DATA)) { const im = new Image(); im.src = src; REGIONAL_SPRITES[key] = im; }
     const REGIONAL_BUILDING_BY_LOCATION = {haldren:"nordheim",aelthir:"sylvaris",dur_khazad:"kardum",qasr_mahira:"qadresh",ghor_marak:"ghor",meridion:"meridia"};
     for (const locId of ["varenholt","drakmor"]) {
-      const map=LOCAL_MAPS[locId];
-      map.buildings.push({id:`${locId}_market`,name:`Mercado de ${map.name}`,x:2.0,y:11.6,style:"regionalMarket",market:true,roof:"#9a6337",wall:"#c6ad87",door:{x:2.7,y:10.9},action:"Negociar",desc:`Mercado local de ${map.kingdom}, com provisões, armas, escudos e armaduras da Legião.`,collision:{halfW:0.72,halfH:0.62}});
+      const map = LOCAL_MAPS[locId];
+      const market = {id:`${locId}_market`,name:`Mercado de ${map.name}`,x:2.0,y:11.6,style:"regionalMarket",market:true,roof:"#9a6337",wall:"#c6ad87",door:{x:2.7,y:10.9},action:"Negociar",desc:`Mercado local de ${map.kingdom}, com provisões, armas, escudos e armaduras da Legião.`,collision:{halfW:0.72,halfH:0.62}};
+      placeBuildingSafely(map, market);
+      map.buildings.push(market);
     }
     for (const [locId, theme] of Object.entries(REGIONAL_BUILDING_BY_LOCATION)) {
       const map = LOCAL_MAPS[locId]; if (!map) continue;
       const market = {id:`${locId}_market`,name:`Mercado de ${map.name}`,x:(locId === "meridion" ? 4.5 : 11.8),y:(locId === "meridion" ? 13.5 : 11.6),style:"regionalMarket",market:true,roof:"#9a6337",wall:"#c6ad87",door:{x:11.2,y:10.9},action:"Negociar",desc:`Mercado local de ${map.kingdom}, com alimentos, armas, escudos e armaduras tradicionais.`,collision:{halfW:0.72,halfH:0.62}};
+      placeBuildingSafely(map, market);
       map.buildings.push(market);
-      map.buildings.push({id:`${locId}_home_a`,name:"Casa dos moradores",x:2.0,y:11.5,style:"regionalHouse",roof:map.palette.d0,wall:map.palette.r0,door:{x:2.7,y:10.8},action:"Inspecionar",desc:"Moradia de habitantes locais.",collision:{halfW:0.52,halfH:0.48}});
-      map.buildings.push({id:`${locId}_home_b`,name:"Oficina local",x:13.5,y:3.2,style:"regionalHouse",roof:map.palette.d1,wall:map.palette.r1,door:{x:12.8,y:3.9},action:"Inspecionar",desc:"Pequena oficina de artesãos da região.",collision:{halfW:0.52,halfH:0.48}});
+      const homeA = {id:`${locId}_home_a`,name:"Casa dos moradores",x:2.0,y:11.5,style:"regionalHouse",roof:map.palette.d0,wall:map.palette.r0,door:{x:2.7,y:10.8},action:"Inspecionar",desc:"Moradia de habitantes locais.",collision:{halfW:0.52,halfH:0.48}};
+      placeBuildingSafely(map, homeA);
+      map.buildings.push(homeA);
+      const homeB = {id:`${locId}_home_b`,name:"Oficina local",x:13.5,y:3.2,style:"regionalHouse",roof:map.palette.d1,wall:map.palette.r1,door:{x:12.8,y:3.9},action:"Inspecionar",desc:"Pequena oficina de artesãos da região.",collision:{halfW:0.52,halfH:0.48}};
+      placeBuildingSafely(map, homeB);
+      map.buildings.push(homeB);
     }
 
     /*************************************************************************
@@ -4237,6 +4339,177 @@
       requestAnimationFrame(loop);
     };
 
-  </script>
-</body>
+  
+
+/* Elyndor collision layer — v1.1
+ * Collision uses the same local-map coordinates as the isometric engine.
+ */
+(() => {
+  "use strict";
+  if (window.__elyndorCollisionV1) return;
+  window.__elyndorCollisionV1 = true;
+
+  const blockedTile = tile => tile === 2 || tile === 6;
+  const placementBlockedTile = tile => tile === 1 || tile === 2 || tile === 4 || tile === 6;
+  const finite = (value, fallback) => Number.isFinite(Number(value)) ? Number(value) : fallback;
+
+  function dimensions(building) {
+    const c = building.collision || {};
+    return {
+      halfW: Math.max(0.18, finite(c.halfW, building.style === "house" ? 0.58 : 0.92)),
+      halfH: Math.max(0.18, finite(c.halfH, building.style === "house" ? 0.52 : 0.82))
+    };
+  }
+
+  function pointInPolygon(x, y, points) {
+    let inside = false;
+    for (let i = 0, j = points.length - 1; i < points.length; j = i++) {
+      const a = points[i], b = points[j];
+      const crosses = ((a.y > y) !== (b.y > y)) &&
+        (x < (b.x - a.x) * (y - a.y) / ((b.y - a.y) || 1e-9) + a.x);
+      if (crosses) inside = !inside;
+    }
+    return inside;
+  }
+
+  function distanceToSegment(px, py, ax, ay, bx, by) {
+    const dx = bx - ax, dy = by - ay;
+    const length2 = dx * dx + dy * dy;
+    const t = length2 ? Math.max(0, Math.min(1, ((px - ax) * dx + (py - ay) * dy) / length2)) : 0;
+    return Math.hypot(px - (ax + t * dx), py - (ay + t * dy));
+  }
+
+  function buildingContains(building, x, y, padding) {
+    const c = building.collision || {};
+    if (Array.isArray(c.points) && c.points.length >= 3) {
+      const points = c.points.map(p => ({
+        x: building.x + finite(p.x, 0),
+        y: building.y + finite(p.y, 0)
+      }));
+      if (pointInPolygon(x, y, points)) return true;
+      for (let i = 0; i < points.length; i++) {
+        const a = points[i], b = points[(i + 1) % points.length];
+        if (distanceToSegment(x, y, a.x, a.y, b.x, b.y) <= padding) return true;
+      }
+      return false;
+    }
+    const { halfW, halfH } = dimensions(building);
+    const dx = Math.abs(x - building.x), dy = Math.abs(y - building.y);
+    const type = c.type || "diamond";
+    if (type === "circle") return Math.hypot(dx, dy) < Math.max(halfW, halfH) + padding;
+    if (type === "rect") return dx < halfW + padding && dy < halfH + padding;
+    return dx / (halfW + padding) + dy / (halfH + padding) < 1;
+  }
+
+  function walkable(x, y, radius = PLAYER_RADIUS) {
+    const mapSize = typeof MAP_SIZE === "number" ? MAP_SIZE : 20;
+    const r = Math.max(0.12, finite(radius, 0.22));
+    if (x < 0.5 + r * 0.25 || y < 0.5 + r * 0.25 ||
+        x >= mapSize - 0.5 - r * 0.25 || y >= mapSize - 0.5 - r * 0.25) return false;
+
+    const map = getCurrentMap();
+    if (!map || !Array.isArray(map.tiles)) return false;
+
+    const d = r * 0.78;
+    const samples = [
+      [x, y], [x - d, y], [x + d, y], [x, y - d], [x, y + d],
+      [x - d * 0.7, y - d * 0.7], [x + d * 0.7, y - d * 0.7],
+      [x - d * 0.7, y + d * 0.7], [x + d * 0.7, y + d * 0.7]
+    ];
+    for (const [sx, sy] of samples) {
+      const tx = Math.floor(sx), ty = Math.floor(sy);
+      if (tx < 0 || ty < 0 || tx >= mapSize || ty >= mapSize) return false;
+      if (blockedTile(map.tiles[ty]?.[tx])) return false;
+    }
+
+    for (const building of (map.buildings || [])) {
+      if (buildingContains(building, x, y, r * 0.55)) return false;
+    }
+    for (const tree of (map.trees || [])) {
+      const treeRadius = Math.max(0.32, finite(tree.collisionRadius, 0.43));
+      if (Math.hypot(x - tree.x, y - tree.y) < treeRadius + r * 0.55) return false;
+    }
+    return true;
+  }
+
+  // The original engine and NPC movement call this global function.
+  window.isWalkable = walkable;
+
+  function auditCurrentMap() {
+    const map = getCurrentMap();
+    if (!map) return [];
+    const issues = [];
+    const buildings = map.buildings || [];
+
+    for (let i = 0; i < buildings.length; i++) {
+      const a = buildings[i];
+      const A = dimensions(a);
+      const minX = Math.floor(a.x - A.halfW), maxX = Math.floor(a.x + A.halfW);
+      const minY = Math.floor(a.y - A.halfH), maxY = Math.floor(a.y + A.halfH);
+      for (let ty = minY; ty <= maxY; ty++) {
+        for (let tx = minX; tx <= maxX; tx++) {
+          const tile = map.tiles?.[ty]?.[tx];
+          if (placementBlockedTile(tile)) {
+            issues.push({ type: "building-on-road-water-bridge-or-wall", building: a.id, x: a.x, y: a.y, tileX: tx, tileY: ty, tile });
+          }
+        }
+      }
+
+      if (map.spawn && Math.abs(a.x - map.spawn.x) < A.halfW + 0.35 &&
+          Math.abs(a.y - map.spawn.y) < A.halfH + 0.35) {
+        issues.push({ type: "building-near-spawn", building: a.id });
+      }
+
+      for (let j = i + 1; j < buildings.length; j++) {
+        const b = buildings[j], B = dimensions(b);
+        if (Math.abs(a.x - b.x) < A.halfW + B.halfW &&
+            Math.abs(a.y - b.y) < A.halfH + B.halfH) {
+          issues.push({ type: "building-overlap", a: a.id, b: b.id, x: a.x, y: a.y });
+        }
+      }
+
+      for (const tree of (map.trees || [])) {
+        const tr = Math.max(0.32, finite(tree.collisionRadius, 0.43));
+        if (Math.abs(a.x - tree.x) < A.halfW + tr &&
+            Math.abs(a.y - tree.y) < A.halfH + tr) {
+          issues.push({ type: "building-overlaps-tree", building: a.id, x: a.x, y: a.y, treeX: tree.x, treeY: tree.y });
+        }
+      }
+    }
+    return issues;
+  }
+
+  function auditAllMaps() {
+    const results = [];
+    const original = state.currentLocationId;
+    try {
+      for (const [id, map] of Object.entries(LOCAL_MAPS || {})) {
+        state.currentLocationId = id;
+        const issues = auditCurrentMap();
+        if (issues.length) results.push({ map: id, name: map.name, issues });
+      }
+    } finally {
+      state.currentLocationId = original;
+    }
+    return results;
+  }
+
+  window.ElyndorCollision = {
+    version: "1.1",
+    isWalkable: walkable,
+    auditCurrentMap,
+    auditAllMaps
+  };
+
+  try {
+    const issues = auditAllMaps();
+    if (issues.length) console.warn("[Elyndor] Auditoria de construções encontrou posições que precisam de revisão:", issues);
+    else console.info("[Elyndor] Auditoria dos nove mapas: construções fora de estradas, rios, pontes, muros e outras construções.");
+  } catch (error) {
+    console.warn("[Elyndor] Diagnóstico de colisão adiado:", error);
+  }
+})();
+
+</script>
+  </body>
 </html>

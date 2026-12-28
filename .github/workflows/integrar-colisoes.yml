@@ -1,0 +1,73 @@
+name: Integrar camada de colisao de Elyndor
+on:
+  push:
+    branches:
+      - colisoes-construcoes-v1
+    paths:
+      - collision-system.js
+      - apply-map-layout.py
+      - browser-smoke.js
+      - test-collision.js
+      - package.json
+      - .github/workflows/integrar-colisoes.yml
+permissions:
+  contents: write
+jobs:
+  integrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: colisoes-construcoes-v1
+          fetch-depth: 0
+      - name: Corrigir posições e sincronizar colisões
+        run: python3 apply-map-layout.py
+      - name: Integrar no mesmo escopo do motor do jogo
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          html_path = Path("index.html")
+          source_path = Path("collision-system.js")
+          html = html_path.read_text(encoding="utf-8")
+          source = source_path.read_text(encoding="utf-8")
+          changed = False
+          tag_start = html.find('<script src="./collision-system.js">')
+          if tag_start >= 0:
+              tag_end = html.find("</script>", tag_start)
+              if tag_end < 0:
+                  raise SystemExit("Tag antiga do modulo esta incompleta.")
+              html = html[:tag_start] + html[tag_end + len("</script>"):]
+              changed = True
+          cleaned = html.replace(r"\n</body>", "</body>")
+          if cleaned != html:
+              html = cleaned
+              changed = True
+          body_at = html.rfind("</body>")
+          script_at = html.rfind("</script>", 0, body_at)
+          if body_at < 0 or script_at < 0:
+              raise SystemExit("Nao foi encontrado o script principal.")
+          if "Elyndor collision layer — v1" not in html:
+              html = html[:script_at] + "\n\n" + source + "\n" + html[script_at:]
+              changed = True
+          if changed:
+              html_path.write_text(html, encoding="utf-8")
+          PY
+      - name: Validar JavaScript e testes existentes
+        run: |
+          node --check collision-system.js
+          npm test
+      - name: Testar jogo real em Chromium no formato móvel
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+          python3 -m http.server 8000 >/tmp/elyndor-http.log 2>&1 &
+          node browser-smoke.js
+      - name: Salvar integracao na branch
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.html
+            git commit -m "Limpa integracao da camada de colisao"
+            git push
+          fi
