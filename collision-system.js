@@ -107,7 +107,7 @@
         for (let tx = minX; tx <= maxX; tx++) {
           const tile = map.tiles?.[ty]?.[tx];
           if (placementBlockedTile(tile)) {
-            issues.push({ type: "building-on-road-water-bridge-or-wall", building: a.id, tileX: tx, tileY: ty, tile });
+            issues.push({ type: "building-on-road-water-bridge-or-wall", building: a.id, x: a.x, y: a.y, tileX: tx, tileY: ty, tile });
           }
         }
       }
@@ -121,7 +121,7 @@
         const b = buildings[j], B = dimensions(b);
         if (Math.abs(a.x - b.x) < A.halfW + B.halfW &&
             Math.abs(a.y - b.y) < A.halfH + B.halfH) {
-          issues.push({ type: "building-overlap", a: a.id, b: b.id });
+          issues.push({ type: "building-overlap", a: a.id, b: b.id, x: a.x, y: a.y });
         }
       }
 
@@ -129,7 +129,7 @@
         const tr = Math.max(0.32, finite(tree.collisionRadius, 0.43));
         if (Math.abs(a.x - tree.x) < A.halfW + tr &&
             Math.abs(a.y - tree.y) < A.halfH + tr) {
-          issues.push({ type: "building-overlaps-tree", building: a.id, treeX: tree.x, treeY: tree.y });
+          issues.push({ type: "building-overlaps-tree", building: a.id, x: a.x, y: a.y, treeX: tree.x, treeY: tree.y });
         }
       }
     }
