@@ -15,6 +15,7 @@ const { chromium } = require("playwright");
       mapAudit: window.ElyndorCollision.auditAllMaps(),
       spawnWalkable: window.isWalkable(7.5, 6.5)
     }));
+    console.log("AUDITORIA REAL DOS MAPAS:", JSON.stringify(result.mapAudit, null, 2));
     assert.equal(result.version, "1.1", "versão nova da camada de colisão carregada");
     assert.equal(result.sameMovementFunction, true, "motor de movimento usa a colisão nova");
     assert.equal(result.mapAudit.length, 0, "auditoria real dos nove mapas sem conflitos");
