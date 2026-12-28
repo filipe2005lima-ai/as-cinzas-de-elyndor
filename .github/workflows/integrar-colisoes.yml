@@ -24,12 +24,16 @@ jobs:
           source_path = Path("collision-system.js")
           html = html_path.read_text(encoding="utf-8")
           source = source_path.read_text(encoding="utf-8")
-          marker = "</body>"
-          if marker not in html:
-              raise SystemExit("Nao foi encontrado o fechamento de body.")
-          body_at = html.rfind(marker)
+          # Remove a tentativa anterior de carregar o modulo por script externo.
+          tag_start = html.find('<script src="./collision-system.js">')
+          if tag_start >= 0:
+              tag_end = html.find("</script>", tag_start)
+              if tag_end < 0:
+                  raise SystemExit("Tag antiga do modulo esta incompleta.")
+              html = html[:tag_start] + html[tag_end + len("</script>"):]
+          body_at = html.rfind("</body>")
           script_at = html.rfind("</script>", 0, body_at)
-          if script_at < 0:
+          if body_at < 0 or script_at < 0:
               raise SystemExit("Nao foi encontrado o script principal.")
           if "Elyndor collision layer — v1" not in html:
               html = html[:script_at] + "\n\n" + source + "\n" + html[script_at:]
@@ -45,6 +49,6 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add index.html
-            git commit -m "Integra camada de colisao no motor principal"
+            git commit -m "Corrige integracao da camada de colisao"
             git push
           fi
