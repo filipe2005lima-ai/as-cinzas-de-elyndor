@@ -1,0 +1,45 @@
+name: Integrar camada de colisao de Elyndor
+on:
+  push:
+    branches:
+      - colisoes-construcoes-v1
+    paths:
+      - collision-system.js
+      - .github/workflows/integrar-colisoes.yml
+permissions:
+  contents: write
+jobs:
+  integrar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: colisoes-construcoes-v1
+          fetch-depth: 0
+      - name: Conectar camada de colisao ao jogo
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("index.html")
+          html = p.read_text(encoding="utf-8")
+          tag = '<script src="./collision-system.js"></script>'
+          if tag not in html:
+              marker = "</body>"
+              if marker not in html:
+                  raise SystemExit("Nao foi encontrado o fechamento de body.")
+              html = html.replace(marker, "  " + tag + "\\n" + marker, 1)
+              p.write_text(html, encoding="utf-8")
+          PY
+      - name: Validar sintaxe e testes existentes
+        run: |
+          node --check collision-system.js
+          npm test
+      - name: Salvar integracao na branch
+        run: |
+          if ! git diff --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add index.html
+            git commit -m "Integra camada de colisao do mapa"
+            git push
+          fi
